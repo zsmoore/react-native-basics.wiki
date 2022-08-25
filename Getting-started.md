@@ -40,3 +40,7 @@ Before looking at the code we can run
 To boot up the app in a browser  
 
 In your terminal we will see that we have started up process which will hot reload our project based on changes to the source files as well as allow us to reload the app, debug the app, etc. 
+
+The last thing to do is remove the git tracking from our sub project since expo boots up the app with git integrated.  
+We do  
+`cd first-project && rm -rf .git/` to do so.
